@@ -1,0 +1,17 @@
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.csproj.AssemblyReference.cache
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.AssemblyInfoInputs.cache
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.AssemblyInfo.cs
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.csproj.CoreCompileInputs.cache
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\ConsoleAppDemo.exe
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\ConsoleAppDemo.deps.json
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\ConsoleAppDemo.runtimeconfig.json
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\ConsoleAppDemo.dll
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\ConsoleAppDemo.pdb
+D:\ConsoleAppDemo\ConsoleAppDemo\bin\Debug\net10.0\Spectre.Console.dll
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleA.B1D79DA7.Up2Date
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.dll
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\refint\ConsoleAppDemo.dll
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.pdb
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ConsoleAppDemo.genruntimeconfig.cache
+D:\ConsoleAppDemo\ConsoleAppDemo\obj\Debug\net10.0\ref\ConsoleAppDemo.dll
